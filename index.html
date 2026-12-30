@@ -2,17 +2,48 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Planejador Pedagógico: apoio à criação de planos de aula e sequências didáticas com referências à BNCC, BNCC Computação e Referencial Curricular Gaúcho.">
+<meta name="theme-color" content="#123b72">
 <title>Planejador Pedagógico | Professor Leandro Ludwig</title>
-<link rel="icon" href="assets/icone.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="top"><a class="brand" href="index.html"><span class="mark">PP</span> Planejador Pedagógico</a><nav><a href="#sobre">Sobre</a><a href="#recursos">Recursos</a><a href="suporte.html">Suporte</a></nav></header>
+<header class="top">
+  <div class="brand"><div class="mark">PP</div><div><strong>Planejador Pedagógico</strong><small>por Professor Leandro Ludwig</small></div></div>
+  <span class="free">GRATUITO</span>
+</header>
 <main>
-<section class="hero"><div class="hero-copy"><p class="eyebrow">UMA FERRAMENTA PARA QUEM ENSINA</p><h1>Planejamento inteligente. <span>Ensino ainda melhor.</span></h1><p>Um assistente pedagógico para apoiar professores na elaboração de planos de aula, sequências didáticas, atividades e avaliações.</p><a class="cta" href="#sobre">Conheça o projeto</a><p class="by">Criado por <strong>Professor Leandro Ludwig</strong></p></div><img class="banner" src="assets/banner-planejador-pedagogico.png" alt="Identidade visual do Planejador Pedagógico, em azul e branco"></section>
-<section id="sobre" class="section"><p class="eyebrow">SOBRE O PROJETO</p><h2>Mais clareza no planejamento, mais tempo para ensinar.</h2><p>O Planejador Pedagógico é um projeto independente criado para apoiar o trabalho docente. Seu objetivo é facilitar a organização de propostas pedagógicas e aproximar o planejamento das referências curriculares.</p><p>O assistente utiliza como referências a <strong>Base Nacional Comum Curricular (BNCC)</strong>, a <strong>BNCC Computação</strong> e o <strong>Referencial Curricular Gaúcho (RCG)</strong>. A adequação final do planejamento à turma, ao contexto escolar e às orientações da rede continua sendo responsabilidade do professor.</p></section>
-<section id="recursos" class="section cards"><article><h3>Planos de aula</h3><p>Organização de objetivos, conteúdos, estratégias, recursos e avaliação.</p></article><article><h3>Sequências didáticas</h3><p>Propostas estruturadas em etapas, com progressão de aprendizagem.</p></article><article><h3>Referências curriculares</h3><p>Apoio à consulta e ao alinhamento com BNCC, BNCC Computação e RCG.</p></article></section>
-<section class="callout"><h2>Feito para professores.</h2><p>Projeto gratuito, com a intenção de contribuir com educadores de todo o Brasil.</p><a class="cta light" href="suporte.html">Fale com o responsável</a></section>
+<section class="hero">
+ <div class="eyebrow">PLANEJAMENTO COM INTENCIONALIDADE</div>
+ <h1>Uma boa aula começa<br><em>com um bom planejamento.</em></h1>
+ <p>Organize objetivos, habilidades, atividades e avaliação em um só lugar. Sem cadastro, sem instalação e sem mensalidade.</p>
+ <a class="primary" href="#planejar">COMEÇAR MEU PLANEJAMENTO <span>→</span></a>
+</section>
+<section class="workspace" id="planejar">
+ <div class="section-head"><div><div class="eyebrow">ÁREA DE TRABALHO</div><h2>Monte seu planejamento</h2></div><span class="local">Seus dados ficam neste dispositivo</span></div>
+ <div class="grid">
+  <label>Etapa de ensino<select id="etapa"><option>Educação Infantil</option><option selected>Ensino Fundamental - Anos Iniciais</option><option>Ensino Fundamental - Anos Finais</option><option>Ensino Médio</option><option>EJA / Outra modalidade</option></select></label>
+  <label>Ano / turma<input id="ano" placeholder="Ex.: 5º ano A"></label>
+  <label>Componente curricular<input id="componente" placeholder="Ex.: Educação Física"></label>
+  <label>Duração<select id="duracao"><option>30 minutos</option><option selected>50 minutos</option><option>60 minutos</option><option>90 minutos</option><option>100 minutos</option><option>120 minutos</option><option>Outro</option></select></label>
+  <label class="wide">Tema / conteúdo<input id="tema" placeholder="Ex.: Jogos cooperativos, frações, leitura de notícias..."></label>
+  <label>Número de estudantes<input id="turma" placeholder="Ex.: 25"></label>
+  <label>Recursos disponíveis<input id="recursos" placeholder="Ex.: quadra, bolas, cartolina, projetor..."></label>
+  <label class="wide">Observações e necessidades de adaptação<textarea id="adaptacoes" rows="2" placeholder="Ex.: estudantes com diferentes níveis de aprendizagem, acessibilidade, pouco material..."></textarea></label>
+ </div>
+ <div class="actions"><button class="primary" id="gerar">GERAR ESTRUTURA DO PLANO →</button><button class="ghost" id="limpar">Limpar campos</button></div>
+ <p class="hint">A ferramenta organiza um modelo editável. Confira e complemente as habilidades curriculares conforme o documento oficial da sua rede.</p>
+</section>
+<section class="output" id="resultado" hidden>
+ <div class="section-head"><div><div class="eyebrow">DOCUMENTO EDITÁVEL</div><h2>Seu plano de aula</h2></div><div class="actions compact"><button class="ghost" id="copiar">Copiar texto</button><button class="primary" id="imprimir">Salvar / imprimir PDF</button></div></div>
+ <article id="plano" contenteditable="true" spellcheck="true"></article>
+ <p class="hint">Clique em qualquer trecho do plano para editar antes de copiar ou salvar em PDF.</p>
+</section>
+<section class="features">
+ <div><b>01 / Organize</b><h3>Planejamento claro</h3><p>Campos essenciais para estruturar uma aula com começo, desenvolvimento e fechamento.</p></div>
+ <div><b>02 / Adapte</b><h3>Olhar para a turma</h3><p>Registre recursos, quantidade de estudantes e estratégias de inclusão.</p></div>
+ <div><b>03 / Exporte</b><h3>Pronto para usar</h3><p>Edite, copie ou salve seu planejamento em PDF pelo próprio navegador.</p></div>
+</section>
 </main>
-<footer><span>© 2026 Planejador Pedagógico · Professor Leandro Ludwig</span><div><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de uso</a><a href="suporte.html">Suporte</a></div></footer>
+<footer><strong>Planejador Pedagógico</strong><br>Criado pelo Professor Leandro Ludwig · Ferramenta gratuita</footer>
+<script src="app.js"></script>
 </body></html>
