@@ -1,0 +1,22 @@
+PLANEJADOR PEDAGÓGICO — SITE OFICIAL
+Criado por Professor Leandro Ludwig
+
+CONTEÚDO
+- index.html: página inicial
+- suporte.html: suporte e contato
+- privacidade.html: política de privacidade
+- termos.html: termos de uso
+- styles.css: identidade visual e layout responsivo
+- assets/: imagem de apresentação e ícone
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Abra o repositório professorludwig.github.io no GitHub.
+2. Clique em Add file > Upload files.
+3. Envie todos os arquivos e pastas que estão dentro desta pasta (não envie apenas o ZIP).
+4. Clique em Commit changes.
+5. Abra Settings > Pages.
+6. Em Build and deployment, selecione Deploy from a branch, branch main e pasta /(root), e salve.
+7. Aguarde a publicação e visite https://professorludwig.github.io
+
+ATENÇÃO
+As páginas de privacidade e termos são um texto inicial informativo. Revise-as antes de publicar, especialmente se o funcionamento do projeto ou os serviços utilizados mudarem. O site não contém formulários nem coleta própria de dados.
